@@ -1,0 +1,7 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "allow": ["Bash(git status)", "Bash(git diff:*)", "Bash(git log:*)", "Bash(ls:*)", "Read", "Grep", "Glob"],
+    "deny":  ["Bash(git push --force:*)", "Bash(rm -rf:*)"]
+  }
+}
